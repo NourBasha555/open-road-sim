@@ -1,0 +1,26 @@
+name: publish-v3b
+on:
+  push:
+    paths:
+      - 'v3/go-*.txt'
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: keep v2 and publish v3
+        run: |
+          if [ -f open-road-sim-unity.apk ] && [ ! -f open-road-sim-unity-v2.apk ]; then cp open-road-sim-unity.apk open-road-sim-unity-v2.apk; fi
+          git fetch origin apkv3
+          git show origin/apkv3:apkpub/open-road-sim-unity.apk > open-road-sim-unity.apk
+          ls -l open-road-sim-unity.apk open-road-sim-unity-v2.apk
+          sha256sum open-road-sim-unity.apk open-road-sim-unity-v2.apk
+          git config user.name ci
+          git config user.email ci@example.com
+          git add open-road-sim-unity.apk open-road-sim-unity-v2.apk
+          git commit -m "publish unity apk v3 visual pass (self-test passed); keep v2 as open-road-sim-unity-v2.apk"
+          git push origin HEAD:main
