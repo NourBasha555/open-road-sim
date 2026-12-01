@@ -1,0 +1,62 @@
+name: unity-apk-site
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: free disk
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL || true
+          df -h /
+      - name: login, license, editor, build
+        shell: bash
+        run: |
+          export PATH="$HOME/.local/bin:$PATH"
+          curl -fsSL https://unity.com/install.sh | bash
+          mkdir -p proj && cat unity-parts/part*.txt | tr -d "\n" | base64 -d | tar xz -C proj
+          sed -i 's/"com.unity.modules.ui": "1.0.0",/"com.unity.modules.ui": "1.0.0",\n    "com.unity.modules.vehicles": "1.0.0",/' proj/Packages/manifest.json
+          cat proj/Packages/manifest.json
+          timeout 900 unity auth login --insecure-storage > login.log 2>&1 &
+          LP=$!
+          for i in $(seq 1 30); do grep -q https login.log && break; sleep 2; done
+          echo "=== LOGIN URL ==="
+          cat login.log
+          echo "=== WAITING FOR APPROVAL ==="
+          wait $LP || { echo "login failed"; exit 1; }
+          echo "=== LOGGED IN ==="
+          unity license activate --personal --accept-eula
+          unity license status
+          echo "=== INSTALL EDITOR ==="
+          unity install lts -m android --child-modules --yes --accept-eula
+          unity editors -i || true
+          V=$(ls "$HOME/Unity/Hub/Editor" | head -1)
+          echo "EDITOR VERSION: $V"
+          mkdir -p proj/ProjectSettings
+          printf 'm_EditorVersion: %s\n' "$V" > proj/ProjectSettings/ProjectVersion.txt
+          echo "=== BUILD ==="
+          cd proj
+          unity build . --target Android --execute-method BuildScript.Build --editor-version "$V" --output Build/open-road-sim.apk --allow-dirty-build
+          echo "=== BUILD DONE ==="
+          ls -la Build
+      - name: publish apk to main
+        if: success()
+        run: |
+          git config user.name "build-bot"
+          git config user.email "build-bot@users.noreply.github.com"
+          cp proj/Build/open-road-sim.apk ./open-road-sim-unity.apk
+          git add open-road-sim-unity.apk
+          git commit -m "add Unity APK build"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: apk-and-logs
+          path: |
+            proj/Build/*.apk
+            proj/Logs/
+          if-no-files-found: warn
