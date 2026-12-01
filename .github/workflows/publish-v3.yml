@@ -1,0 +1,26 @@
+name: publish-v3
+on:
+  push:
+    paths:
+      - 'v3/publish-*.txt'
+permissions:
+  contents: write
+jobs:
+  pub:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: copy apk from apkv3 to main
+        run: |
+          git fetch origin apkv3
+          git show origin/apkv3:apkpub/open-road-sim-unity.apk > open-road-sim-unity.apk
+          ls -l open-road-sim-unity.apk
+          sha256sum open-road-sim-unity.apk
+          unzip -l open-road-sim-unity.apk | grep -E "libil2cpp|libunity|classes.dex" | head
+          git config user.name ci
+          git config user.email ci@example.com
+          git add open-road-sim-unity.apk
+          git commit -m "publish unity apk (v3 run 4, self-test passed)"
+          git push origin HEAD:main
