@@ -44,6 +44,9 @@ jobs:
           cp "suburb/Models/FBX format/Textures/colormap.png" $R/suburb/
           { echo "3D models: Kenney (www.kenney.nl), Creative Commons Zero (CC0)."; echo "Car Kit 3.1, City Kit Roads 2.2, City Kit Commercial 2.1, City Kit Suburban 2.0"; } > $R/CREDITS.txt
           cd ..
+          mkdir -p proj/Assets/Resources/cars3d && unzip -oq v3/cars3d.zip -d proj/Assets/Resources/cars3d
+          ls proj/Assets/Resources/cars3d | head -40
+          { echo "Cars (CC BY 4.0, via Sketchfab): Midsize luxury sedan by MaG80; Saba V12 95, Bokaroo 67, Milano 95 by DanielZhabotinsky."; } >> proj/Assets/Resources/CREDITS.txt
           find proj/Assets -type f | wc -l
           du -sh proj/Assets
       - name: unity login, license, editor
