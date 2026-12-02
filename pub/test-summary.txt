@@ -1,0 +1,148 @@
+[Licensing::IpcConnector] Channel LicenseClient-runner doesn't exist
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runner" at "2026-12-02T06:04:28.078684Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-runner" (connect: 0.07s, validation: 0.01s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runner-notifications" at "2026-12-02T06:04:28.08403Z"
+[Licensing::Module] License group:
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+Forcing GfxDevice: OpenGL Core
+kGfxThreadingModeNonThreaded is not supported on OpenGL Core. Reverting to kGfxThreadingModeDirect instead.
+GLX Extensions: GLX_ARB_context_flush_control GLX_ARB_create_context GLX_ARB_create_context_no_error GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_ARB_framebuffer_sRGB GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_create_context_es2_profile GLX_EXT_create_context_es_profile GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_EXT_no_config_context GLX_EXT_texture_from_pixmap GLX_EXT_visual_info GLX_EXT_visual_rating GLX_MESA_copy_sub_buffer GLX_MESA_gl_interop GLX_MESA_query_renderer GLX_SGIS_multisample GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGIX_visual_select_group GLX_SGI_make_current_read 
+Renderer: llvmpipe (LLVM 21.1.8, 256 bits)
+GLES:     0
+ GL_3DFX_texture_compression_FXT1 GL_AMD_conservative_depth GL_AMD_draw_buffers_blend GL_AMD_gpu_shader_int64 GL_AMD_multi_draw_indirect GL_AMD_pinned_memory GL_AMD_query_buffer_object GL_AMD_seamless_cubemap_per_texture GL_AMD_shader_stencil_export GL_AMD_shader_trinary_minmax GL_AMD_texture_texture4 GL_AMD_vertex_shader_layer GL_AMD_vertex_shader_viewport_index GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ARB_ES2_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_ES3_compatibility GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_compressed_texture_pixel_storage GL_ARB_compute_shader GL_ARB_conditional_render_inverted GL_ARB_conservative_depth GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_A
+RB_draw_buffers_blend GL_ARB_draw_elements_base_vertex GL_ARB_draw_indirect GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragment_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_shader GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoking_vertex GL
+_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_stencil_export GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_t
+exture_buffer_range GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map_array GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_feedback_overflow_query GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARM_shader_framebuffer_fetch_de
+pth_stencil GL_ATI_blend_equation_separate GL_ATI_meminfo GL_ATI_texture_float GL_ATI_texture_mirror_once GL_EXT_EGL_image_storage GL_EXT_EGL_image_storage_compression GL_EXT_EGL_sync GL_EXT_abgr GL_EXT_blend_equation_separate GL_EXT_debug_label GL_EXT_depth_bounds_test GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_pixel_buffer_object GL_EXT_polygon_offset_clamp GL_EXT_provoking_vertex GL_EXT_shader_clock GL_EXT_shader_framebuffer_fetch GL_EXT_shader_framebuffer_fetch_non_coherent GL_EXT_shader_image_load_formatted GL_EXT_shader_integer_mix GL_EXT_texture_array GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture_integer GL_EXT_texture_mirror_clamp 
+GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_snorm GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_IBM_multimode_draw_arrays GL_INTEL_shader_atomic_float_minmax GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_KHR_context_flush_control GL_KHR_debug GL_KHR_no_error GL_KHR_parallel_shader_compile GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_MESA_pack_invert GL_MESA_shader_integer_functions GL_MESA_texture_signed_rgba GL_NVX_gpu_memory_info GL_NV_alpha_to_coverage_dither_control GL_NV_conditional_render GL_NV_copy_image GL_NV_depth_clamp GL_NV_packed_depth_stencil GL_NV_sample_locations GL_NV_shader_atomic_float GL_NV_texture_barrier GL_OES_EGL_image GL_OV
+R_multiview GL_OVR_multiview2 GL_S3_s3tc
+OPENGL LOG: Creating OpenGL 4.5 graphics device ; Context level  <OpenGL 4.5> ; Context handle 990232608
+[ 34/158    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_79F6F99374CE34CF.mvfrm
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+KIT cars ref=sedan measured=2.55 expected=2.55 fix=1
+KIT roads ref=road-straight measured=1 expected=1 fix=1
+KIT city ref=building-a measured=1.293 expected=1.29 fix=1.002326
+KIT suburb ref=tree-large measured=0.767 expected=0.77 fix=0.9961039
+WORLD built: placed=2205 missing=0 chunks=49 combined=49
+SELFTEST: start; placed=2205 missing=0
+SELFTEST: tick
+SELFTEST: waited
+SELFTEST: shot a_overview begin
+SELFTEST: shot a_overview saved
+SELFTEST: shot b_street begin
+SELFTEST: shot b_street saved
+SELFTEST: CARMODEL sedan tris=13740 wheelR=0.3502224
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: after1 fwd=(1.00, 0.00, 0.00)
+SELFTEST: drop from 6m: y after 3s=0.12 minY=-0.04
+SELFTEST: shot c0_topdown begin
+SELFTEST: shot c0_topdown saved
+SELFTEST: shot c_chase begin
+SELFTEST: shot c_chase saved
+SELFTEST: shot d_far begin
+SELFTEST: shot d_far saved
+SELFTEST: shot e_hood begin
+SELFTEST: shot e_hood saved
+SELFTEST: auto t=1 speed=18.9 gear=2 rpm=5662 y=0.12 x=-27.6
+SELFTEST:   diag pos=(-27.6, 0.1, -2.0) fwd=(1.00, 0.02, 0.00) vel=(5.38, 0.02, 0.00) thr=1 brk=0 eng=True wheels G144/0/0 G144/0/0 G221/0/0 G221/0/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=2 speed=33.3 gear=2 rpm=2654 y=0.12 x=-20.1
+SELFTEST:   diag pos=(-20.1, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(9.39, 0.00, 0.00) thr=1 brk=0 eng=True wheels G201/0/0 G201/0/0 G338/1211/0 G338/1211/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=3 speed=52.4 gear=2 rpm=4343 y=0.12 x=-7.9
+SELFTEST:   diag pos=(-7.9, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(14.67, 0.00, 0.00) thr=1 brk=0 eng=True wheels G396/0/0 G396/0/0 G522/1371/0 G522/1371/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) col((-12, 9, -12)) 
+SELFTEST: auto t=4 speed=69.7 gear=3 rpm=3988 y=0.12 x=9.6
+SELFTEST:   diag pos=(9.6, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(19.34, 0.00, 0.00) thr=1 brk=0 eng=True wheels G525/0/0 G525/0/0 G532/0/0 G532/0/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=5 speed=79.0 gear=3 rpm=4132 y=0.12 x=30.4
+SELFTEST:   diag pos=(30.4, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(22.01, 0.00, 0.00) thr=1 brk=0 eng=True wheels G595/0/0 G595/0/0 G715/936/0 G715/936/0  kin=False sleep=False
+SELFTEST:   near: col((36, 13, -12)) GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=6 speed=89.8 gear=3 rpm=4689 y=0.12 x=54.3
+SELFTEST:   diag pos=(54.3, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(25.00, 0.00, 0.00) thr=1 brk=0 eng=True wheels G676/0/0 G676/0/0 G809/925/0 G809/925/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=7 speed=99.8 gear=3 rpm=5183 y=0.12 x=81.2
+SELFTEST:   diag pos=(81.2, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(27.77, 0.00, 0.00) thr=1 brk=0 eng=True wheels G750/0/0 G750/0/0 G892/891/0 G892/891/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: shot f_driving begin
+SELFTEST: shot f_driving saved
+SELFTEST: auto t=8 speed=108.7 gear=3 rpm=5603 y=0.12 x=111.2
+SELFTEST:   diag pos=(111.2, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(30.25, 0.00, 0.00) thr=1 brk=0 eng=True wheels G817/0/0 G817/0/0 G963/845/0 G963/845/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=9 speed=112.3 gear=4 rpm=4129 y=0.12 x=142.2
+SELFTEST:   diag pos=(142.2, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(31.21, 0.00, 0.00) thr=1 brk=0 eng=True wheels G844/0/0 G844/0/0 G966/686/0 G966/686/0  kin=False sleep=False
+SELFTEST:   near: col((132, 9, -12)) GroundCollider((0, -5, 0)) 
+SELFTEST: auto t=10 speed=117.5 gear=4 rpm=4320 y=0.11 x=174.7
+SELFTEST:   diag pos=(174.7, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(32.65, 0.00, 0.00) thr=1 brk=0 eng=True wheels G883/0/0 G883/0/0 G1010/686/0 G1010/686/0  kin=False sleep=False
+SELFTEST:   near: GroundCollider((0, -5, 0)) 
+SELFTEST: steer right: yaw=144 speed=111.1
+SELFTEST: shot g_turning begin
+SELFTEST: shot g_turning saved
+SELFTEST: braked speed=0.0
+SELFTEST: CARMODEL sedan tris=13740 wheelR=0.3502224
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: shot t_traffic1 begin
+SELFTEST: shot t_traffic1 saved
+SELFTEST: shot t_traffic2 begin
+SELFTEST: shot t_traffic2 saved
+SELFTEST: CARMODEL sports tris=16362 wheelR=0.3143525
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: manual speed=55.6 gear=1 engineOn=True y=0.10
+SELFTEST: shot h_manual begin
+SELFTEST: shot h_manual saved
+SELFTEST: CARMODEL sedan tris=13740 wheelR=0.3502224
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: shot car0_front34 begin
+SELFTEST: shot car0_front34 saved
+SELFTEST: shot car0_rear34 begin
+SELFTEST: shot car0_rear34 saved
+SELFTEST: shot car0_side begin
+SELFTEST: shot car0_side saved
+SELFTEST: CARMODEL sports tris=16362 wheelR=0.3143525
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: shot car1_front34 begin
+SELFTEST: shot car1_front34 saved
+SELFTEST: shot car1_rear34 begin
+SELFTEST: shot car1_rear34 saved
+SELFTEST: shot car1_side begin
+SELFTEST: shot car1_side saved
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: shot car2_front34 begin
+SELFTEST: shot car2_front34 saved
+SELFTEST: shot car2_rear34 begin
+SELFTEST: shot car2_rear34 saved
+SELFTEST: shot car2_side begin
+SELFTEST: shot car2_side saved
+SELFTEST: CARMODEL hatch tris=13102 wheelR=0.2987862
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: shot car3_front34 begin
+SELFTEST: shot car3_front34 saved
+SELFTEST: shot car3_rear34 begin
+SELFTEST: shot car3_rear34 saved
+SELFTEST: shot car3_side begin
+SELFTEST: shot car3_side saved
+SELFTEST: CARMODEL sedan tris=13740 wheelR=0.3502224
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: HANDLING Sedan  AUTO 0-100: t=7.2s dist=112m maxPitch=0.9deg
+SELFTEST: HANDLING Sedan  AUTO brake from 100 km/h: dist=35.3m time=2.6s maxPitch=1.3deg maxSlip=0.0deg
+SELFTEST: CARMODEL sedan tris=13740 wheelR=0.3502224
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: HANDLING Sedan  AUTO skidpad 60 km/h full lock: lateral accel=10.4 m/s2 (1.06 g) maxSlip=7.3deg maxRoll=2.5deg speedEnd=55
+SELFTEST: CARMODEL sedan tris=13740 wheelR=0.3502224
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: HANDLING Sedan  AUTO lane change 90 km/h: maxSlip=6.6deg maxRoll=1.8deg finalYawError=1deg speedEnd=90
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: HANDLING SUV  AUTO 0-100: t=7.0s dist=110m maxPitch=1.5deg
+SELFTEST: HANDLING SUV  AUTO brake from 100 km/h: dist=35.0m time=2.6s maxPitch=2.2deg maxSlip=0.0deg
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: HANDLING SUV  AUTO skidpad 60 km/h full lock: lateral accel=10.2 m/s2 (1.04 g) maxSlip=8.0deg maxRoll=3.5deg speedEnd=55
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+SELFTEST: HANDLING SUV  AUTO lane change 90 km/h: maxSlip=7.5deg maxRoll=2.1deg finalYawError=1deg speedEnd=90
+SELFTEST: RESULT PASS
+[Licensing::IpcConnector] LicenseClient-runner-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runner channel disconnected successfully.
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796191638234,"processId":3280,"allocatedMemory":6959395,"memoryLabels":[{"Default":24121},{"Permanent":15960},{"Thread":1084616},{"Manager":17069},{"VertexData":8},{"Geometry":408},{"Texture":296},{"Shader":80202},{"Material":24},{"GfxDevice":36768},{"Animation":456},{"Audio":3032},{"FreeType":8},{"FontEngine":736},{"Physics":2610},{"Physics2D":16},{"Serialization":352},{"Input":26888},{"JobScheduler":33024},{"TextLib":280},{"Mono":32},{"ScriptingNativeRuntime":155096},{"BaseObject":1622632},{"Resource":1064},{"Renderer":3000},{"Transform":4717},{"File":832},{"WebCam":80},{"Culling":32},{"Terrain":11298},{"Wind":24},{"String":15050},{"DynamicArray":83614},{"HashMap":61652},{"Utility":2658784},{"Curl":2648},{"PoolAlloc":1856},{"AI":80},{"TypeTree":14981},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7384},{"Director":8208},{"CloudService":7176},{"WebRequest":12338},{"VR":47794},{"SceneManager":536},{"Video":64},{"LazyScriptCache":32},{"Camera":17},{"Secure":10161},{"Image":16384},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57552},{"StaticSafetyDebugInfo":278528},{"Analytics":464},{"Hierarchy":1416},{"CoreStats":13192},{"Identifiers":6480},{"Gui":128},{"EditorUtility":131683},{"VersionControl":4},{"Undo":979},{"AssetDatabase":324736},{"EditorGi":328},{"UnityConnect":29432},{"Upm":1744},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":200},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2377},{"Licensing":12814},{"AssetReference":32},{"IPCStream":32}]}

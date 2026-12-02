@@ -1,0 +1,119 @@
+1s start; placed=2205 missing=0
+1s tick
+1s waited
+1s shot a_overview begin
+2s shot a_overview saved
+2s shot b_street begin
+4s shot b_street saved
+4s CARMODEL sedan tris=13740 wheelR=0.3502224
+4s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+7s after1 fwd=(1.00, 0.00, 0.00)
+10s drop from 6m: y after 3s=0.12 minY=-0.04
+10s shot c0_topdown begin
+11s shot c0_topdown saved
+11s shot c_chase begin
+11s shot c_chase saved
+12s shot d_far begin
+12s shot d_far saved
+13s shot e_hood begin
+13s shot e_hood saved
+15s auto t=1 speed=18.9 gear=2 rpm=5662 y=0.12 x=-27.6
+15s   diag pos=(-27.6, 0.1, -2.0) fwd=(1.00, 0.02, 0.00) vel=(5.38, 0.02, 0.00) thr=1 brk=0 eng=True wheels G144/0/0 G144/0/0 G221/0/0 G221/0/0  kin=False sleep=False
+15s   near: GroundCollider((0, -5, 0)) 
+17s auto t=2 speed=33.3 gear=2 rpm=2654 y=0.12 x=-20.1
+17s   diag pos=(-20.1, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(9.39, 0.00, 0.00) thr=1 brk=0 eng=True wheels G201/0/0 G201/0/0 G338/1211/0 G338/1211/0  kin=False sleep=False
+17s   near: GroundCollider((0, -5, 0)) 
+18s auto t=3 speed=52.4 gear=2 rpm=4343 y=0.12 x=-7.9
+18s   diag pos=(-7.9, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(14.67, 0.00, 0.00) thr=1 brk=0 eng=True wheels G396/0/0 G396/0/0 G522/1371/0 G522/1371/0  kin=False sleep=False
+18s   near: GroundCollider((0, -5, 0)) col((-12, 9, -12)) 
+19s auto t=4 speed=69.7 gear=3 rpm=3988 y=0.12 x=9.6
+19s   diag pos=(9.6, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(19.34, 0.00, 0.00) thr=1 brk=0 eng=True wheels G525/0/0 G525/0/0 G532/0/0 G532/0/0  kin=False sleep=False
+19s   near: GroundCollider((0, -5, 0)) 
+20s auto t=5 speed=79.0 gear=3 rpm=4132 y=0.12 x=30.4
+20s   diag pos=(30.4, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(22.01, 0.00, 0.00) thr=1 brk=0 eng=True wheels G595/0/0 G595/0/0 G715/936/0 G715/936/0  kin=False sleep=False
+20s   near: col((36, 13, -12)) GroundCollider((0, -5, 0)) 
+21s auto t=6 speed=89.8 gear=3 rpm=4689 y=0.12 x=54.3
+21s   diag pos=(54.3, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(25.00, 0.00, 0.00) thr=1 brk=0 eng=True wheels G676/0/0 G676/0/0 G809/925/0 G809/925/0  kin=False sleep=False
+21s   near: GroundCollider((0, -5, 0)) 
+22s auto t=7 speed=99.8 gear=3 rpm=5183 y=0.12 x=81.2
+22s   diag pos=(81.2, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(27.77, 0.00, 0.00) thr=1 brk=0 eng=True wheels G750/0/0 G750/0/0 G892/891/0 G892/891/0  kin=False sleep=False
+22s   near: GroundCollider((0, -5, 0)) 
+22s shot f_driving begin
+22s shot f_driving saved
+23s auto t=8 speed=108.7 gear=3 rpm=5603 y=0.12 x=111.2
+23s   diag pos=(111.2, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(30.25, 0.00, 0.00) thr=1 brk=0 eng=True wheels G817/0/0 G817/0/0 G963/845/0 G963/845/0  kin=False sleep=False
+23s   near: GroundCollider((0, -5, 0)) 
+24s auto t=9 speed=112.3 gear=4 rpm=4129 y=0.12 x=142.2
+24s   diag pos=(142.2, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(31.21, 0.00, 0.00) thr=1 brk=0 eng=True wheels G844/0/0 G844/0/0 G966/686/0 G966/686/0  kin=False sleep=False
+24s   near: col((132, 9, -12)) GroundCollider((0, -5, 0)) 
+25s auto t=10 speed=117.5 gear=4 rpm=4320 y=0.11 x=174.7
+25s   diag pos=(174.7, 0.1, -2.0) fwd=(1.00, 0.01, 0.00) vel=(32.65, 0.00, 0.00) thr=1 brk=0 eng=True wheels G883/0/0 G883/0/0 G1010/686/0 G1010/686/0  kin=False sleep=False
+25s   near: GroundCollider((0, -5, 0)) 
+28s steer right: yaw=144 speed=111.1
+28s shot g_turning begin
+28s shot g_turning saved
+32s braked speed=0.0
+32s CARMODEL sedan tris=13740 wheelR=0.3502224
+32s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+36s shot t_traffic1 begin
+37s shot t_traffic1 saved
+39s shot t_traffic2 begin
+40s shot t_traffic2 saved
+40s CARMODEL sports tris=16362 wheelR=0.3143525
+40s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+52s manual speed=55.6 gear=1 engineOn=True y=0.10
+52s shot h_manual begin
+52s shot h_manual saved
+52s CARMODEL sedan tris=13740 wheelR=0.3502224
+52s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+54s shot car0_front34 begin
+54s shot car0_front34 saved
+54s shot car0_rear34 begin
+54s shot car0_rear34 saved
+54s shot car0_side begin
+54s shot car0_side saved
+54s CARMODEL sports tris=16362 wheelR=0.3143525
+54s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+56s shot car1_front34 begin
+56s shot car1_front34 saved
+56s shot car1_rear34 begin
+56s shot car1_rear34 saved
+56s shot car1_side begin
+56s shot car1_side saved
+56s CARMODEL suv tris=14674 wheelR=0.3395182
+56s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+58s shot car2_front34 begin
+58s shot car2_front34 saved
+58s shot car2_rear34 begin
+58s shot car2_rear34 saved
+58s shot car2_side begin
+59s shot car2_side saved
+59s CARMODEL hatch tris=13102 wheelR=0.2987862
+59s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+60s shot car3_front34 begin
+60s shot car3_front34 saved
+61s shot car3_rear34 begin
+61s shot car3_rear34 saved
+61s shot car3_side begin
+61s shot car3_side saved
+61s CARMODEL sedan tris=13740 wheelR=0.3502224
+61s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+70s HANDLING Sedan  AUTO 0-100: t=7.2s dist=112m maxPitch=0.9deg
+73s HANDLING Sedan  AUTO brake from 100 km/h: dist=35.3m time=2.6s maxPitch=1.3deg maxSlip=0.0deg
+74s CARMODEL sedan tris=13740 wheelR=0.3502224
+74s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+84s HANDLING Sedan  AUTO skidpad 60 km/h full lock: lateral accel=10.4 m/s2 (1.06 g) maxSlip=7.3deg maxRoll=2.5deg speedEnd=55
+87s CARMODEL sedan tris=13740 wheelR=0.3502224
+87s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+99s HANDLING Sedan  AUTO lane change 90 km/h: maxSlip=6.6deg maxRoll=1.8deg finalYawError=1deg speedEnd=90
+103s CARMODEL suv tris=14674 wheelR=0.3395182
+103s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+112s HANDLING SUV  AUTO 0-100: t=7.0s dist=110m maxPitch=1.5deg
+115s HANDLING SUV  AUTO brake from 100 km/h: dist=35.0m time=2.6s maxPitch=2.2deg maxSlip=0.0deg
+116s CARMODEL suv tris=14674 wheelR=0.3395182
+116s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+126s HANDLING SUV  AUTO skidpad 60 km/h full lock: lateral accel=10.2 m/s2 (1.04 g) maxSlip=8.0deg maxRoll=3.5deg speedEnd=55
+129s CARMODEL suv tris=14674 wheelR=0.3395182
+129s spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+141s HANDLING SUV  AUTO lane change 90 km/h: maxSlip=7.5deg maxRoll=2.1deg finalYawError=1deg speedEnd=90
+145s RESULT PASS

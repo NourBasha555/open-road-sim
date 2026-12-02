@@ -1,0 +1,200 @@
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:578)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1146)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:633)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1146)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: HANDLING Sedan  AUTO lane change 90 km/h: maxSlip=6.6deg maxRoll=1.8deg finalYawError=1deg speedEnd=90
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1164)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:578)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1099)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:633)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1099)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: HANDLING SUV  AUTO 0-100: t=7.0s dist=110m maxPitch=1.5deg
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1114)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: HANDLING SUV  AUTO brake from 100 km/h: dist=35.0m time=2.6s maxPitch=2.2deg maxSlip=0.0deg
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1126)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:578)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1130)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:633)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1130)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: HANDLING SUV  AUTO skidpad 60 km/h full lock: lateral accel=10.2 m/s2 (1.04 g) maxSlip=8.0deg maxRoll=3.5deg speedEnd=55
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1142)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:578)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1146)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: spawn yaw=90 fwd=(1.00, 0.00, 0.00) rbrot=(0, 90, 0)
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game:SpawnCar (int,UnityEngine.Vector3,single) (at Assets/Scripts/Game.cs:633)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1146)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: HANDLING SUV  AUTO lane change 90 km/h: maxSlip=7.5deg maxRoll=2.1deg finalYawError=1deg speedEnd=90
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1164)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+SELFTEST: RESULT PASS
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace () (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:35)
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Game:TLog (string) (at Assets/Scripts/Game.cs:938)
+Game/<SelfTest>d__109:MoveNext () (at Assets/Scripts/Game.cs:1169)
+UnityEngine.SetupCoroutine:InvokeMoveNext (System.Collections.IEnumerator,intptr) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/Coroutines.cs:17)
+
+(Filename: Assets/Scripts/Game.cs Line: 938)
+
+Killing ADB server in 0.033592 seconds.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input System polling thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-runner-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-runner channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+[40m[32minfo[39m[22m[49m: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+Cleanup mono
+debugger-agent: Unable to listen on 45
+[Package Manager] Server process was shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796191638234,"processId":3280,"allocatedMemory":6959395,"memoryLabels":[{"Default":24121},{"Permanent":15960},{"Thread":1084616},{"Manager":17069},{"VertexData":8},{"Geometry":408},{"Texture":296},{"Shader":80202},{"Material":24},{"GfxDevice":36768},{"Animation":456},{"Audio":3032},{"FreeType":8},{"FontEngine":736},{"Physics":2610},{"Physics2D":16},{"Serialization":352},{"Input":26888},{"JobScheduler":33024},{"TextLib":280},{"Mono":32},{"ScriptingNativeRuntime":155096},{"BaseObject":1622632},{"Resource":1064},{"Renderer":3000},{"Transform":4717},{"File":832},{"WebCam":80},{"Culling":32},{"Terrain":11298},{"Wind":24},{"String":15050},{"DynamicArray":83614},{"HashMap":61652},{"Utility":2658784},{"Curl":2648},{"PoolAlloc":1856},{"AI":80},{"TypeTree":14981},{"ScriptManager":512},{"RuntimeInitializeOnLoadManager":64},{"SpriteAtlas":112},{"GI":7384},{"Director":8208},{"CloudService":7176},{"WebRequest":12338},{"VR":47794},{"SceneManager":536},{"Video":64},{"LazyScriptCache":32},{"Camera":17},{"Secure":10161},{"Image":16384},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57552},{"StaticSafetyDebugInfo":278528},{"Analytics":464},{"Hierarchy":1416},{"CoreStats":13192},{"Identifiers":6480},{"Gui":128},{"EditorUtility":131683},{"VersionControl":4},{"Undo":979},{"AssetDatabase":324736},{"EditorGi":328},{"UnityConnect":29432},{"Upm":1744},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":200},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2377},{"Licensing":12814},{"AssetReference":32},{"IPCStream":32}]}
