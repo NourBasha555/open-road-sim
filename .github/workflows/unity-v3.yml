@@ -53,7 +53,12 @@ jobs:
         shell: bash
         run: |
           export PATH="$HOME/.local/bin:$PATH"
-          curl -fsSL https://unity.com/install.sh | bash
+          for i in 1 2 3 4 5; do
+            if curl -fsSL --retry 4 --retry-delay 5 --max-time 120 https://unity.com/install.sh -o /tmp/unity-install.sh; then break; fi
+            echo "unity install.sh download failed, attempt $i"; sleep 10
+          done
+          test -s /tmp/unity-install.sh
+          bash /tmp/unity-install.sh
           timeout 900 unity auth login --insecure-storage > login.log 2>&1 &
           LP=$!
           for i in $(seq 1 40); do grep -q http login.log && break; sleep 2; done
@@ -69,7 +74,7 @@ jobs:
           git push -f origin loginurl > /dev/null 2>&1 || true
           git checkout -f main > /dev/null 2>&1 || true
           echo "=== WAITING FOR APPROVAL ==="
-          wait $LP || { echo "=== LOGIN FAILED ==="; cat login.log; unity auth status || true; exit 1; }
+          wait $LP || { echo "login failed"; exit 1; }
           echo "=== LOGGED IN ==="
           unity license activate --personal --accept-eula
           unity license status
