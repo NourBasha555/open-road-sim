@@ -64,23 +64,30 @@ jobs:
           done
           test -s /tmp/unity-install.sh
           bash /tmp/unity-install.sh
-          timeout 900 unity auth login --insecure-storage > login.log 2>&1 &
-          LP=$!
-          for i in $(seq 1 40); do grep -q http login.log && break; sleep 2; done
-          echo "=== LOGIN URL ==="
-          cat login.log
           git config user.name "build-bot"
           git config user.email "build-bot@users.noreply.github.com"
           git checkout --orphan loginurl > /dev/null 2>&1 || git checkout -f loginurl
           git rm -rf --cached . > /dev/null 2>&1 || true
-          cp login.log pub-login.txt
-          git add -f pub-login.txt
-          git commit -m "login url" > /dev/null 2>&1 || true
-          git push -f origin loginurl > /dev/null 2>&1 || true
+          rm -f login.log pub-login.txt
+          LOGGED=0
+          for attempt in 1 2 3; do
+            rm -f login.log
+            timeout 900 unity auth login --insecure-storage > login.log 2>&1 &
+            LP=$!
+            for i in $(seq 1 40); do grep -q http login.log && break; sleep 2; done
+            echo "=== LOGIN URL attempt $attempt ==="
+            cat login.log
+            cp login.log pub-login.txt
+            git add -f pub-login.txt
+            git commit -m "login url attempt $attempt" > /dev/null 2>&1 || true
+            git push -f origin loginurl > /dev/null 2>&1 || true
+            echo "=== WAITING FOR APPROVAL attempt $attempt ==="
+            if wait $LP; then LOGGED=1; echo "=== LOGGED IN ==="; break; fi
+            echo "login attempt $attempt failed"
+            sleep 5
+          done
           git checkout -f main > /dev/null 2>&1 || true
-          echo "=== WAITING FOR APPROVAL ==="
-          wait $LP || { echo "login failed"; exit 1; }
-          echo "=== LOGGED IN ==="
+          if [ "$LOGGED" != "1" ]; then echo "login failed"; exit 1; fi
           unity license activate --personal --accept-eula
           unity license status
           echo "=== INSTALL EDITOR ==="
