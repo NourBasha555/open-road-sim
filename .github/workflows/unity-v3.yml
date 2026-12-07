@@ -1,5 +1,6 @@
 name: unity-v3
 on:
+  workflow_dispatch:
   push:
     paths:
       - 'v3/run-*.txt'
