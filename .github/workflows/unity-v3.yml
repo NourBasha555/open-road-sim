@@ -55,6 +55,21 @@ jobs:
           { echo ""; echo "\"Nissan Skyline R34 GT-R\" by Lexyc16 (https://sketchfab.com/Lexyc16), licensed CC BY 4.0. Source: https://sketchfab.com/3d-models/nissan-skyline-r34-gt-r-ff8fb2251dfa4bb9979e7022c5a6666c"; } >> proj/Assets/Resources/CREDITS.txt
           find proj/Assets -type f | wc -l
           du -sh proj/Assets
+      - name: ambientCG surfaces (CC0 PBR)
+        run: |
+          S=proj/Assets/Resources/surfaces; mkdir -p "$S"
+          take() { f=$(find /tmp/agx -name "$1" | head -1); if [ -n "$f" ]; then cp "$f" "$S/$2"; fi; }
+          ag() {
+            curl -fsSL --retry 3 -A "Mozilla/5.0" -o /tmp/$1.zip "https://ambientcg.com/get?file=$1.zip" || { echo "ambientCG $1 download failed"; return 0; }
+            rm -rf /tmp/agx; mkdir -p /tmp/agx; unzip -oq /tmp/$1.zip -d /tmp/agx || { echo "ambientCG $1 unzip failed"; return 0; }
+          }
+          ag Asphalt012_1K-JPG;     take Asphalt012_1K-JPG_NormalGL.jpg asphalt_n.jpg
+          ag PavingStones070_1K-JPG; take PavingStones070_1K-JPG_Color.jpg paving_c.jpg; take PavingStones070_1K-JPG_NormalGL.jpg paving_n.jpg
+          ag Concrete034_1K-JPG;    take Concrete034_1K-JPG_Color.jpg ground_c.jpg; take Concrete034_1K-JPG_NormalGL.jpg ground_n.jpg
+          ag Facade001_1K-JPG;      take Facade001_1K-JPG_Color.jpg facade_c.jpg; take Facade001_1K-JPG_NormalGL.jpg facade_n.jpg
+          ag Bricks066_1K-JPG;      take Bricks066_1K-JPG_Color.jpg bricks_c.jpg; take Bricks066_1K-JPG_NormalGL.jpg bricks_n.jpg
+          ls -l "$S" || true
+          { echo ""; echo "PBR surfaces: ambientCG.com (CC0 1.0 Universal) - Asphalt012, PavingStones070, Concrete034, Facade001, Bricks066"; } >> proj/Assets/Resources/CREDITS.txt
       - name: unity login, license, editor
         shell: bash
         run: |
