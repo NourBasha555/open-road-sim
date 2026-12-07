@@ -69,7 +69,7 @@ jobs:
           git push -f origin loginurl > /dev/null 2>&1 || true
           git checkout -f main > /dev/null 2>&1 || true
           echo "=== WAITING FOR APPROVAL ==="
-          wait $LP || { echo "login failed"; exit 1; }
+          wait $LP || { echo "=== LOGIN FAILED ==="; cat login.log; unity auth status || true; exit 1; }
           echo "=== LOGGED IN ==="
           unity license activate --personal --accept-eula
           unity license status
