@@ -86,7 +86,7 @@ jobs:
           git rm -rf --cached . > /dev/null 2>&1 || true
           rm -f login.log pub-login.txt
           LOGGED=0
-          for attempt in 1 2 3; do
+          for attempt in 1 2 3 4 5 6 7 8; do
             rm -f login.log
             timeout 900 unity auth login --insecure-storage > login.log 2>&1 &
             LP=$!
@@ -103,7 +103,11 @@ jobs:
             sleep 5
           done
           git checkout -f main > /dev/null 2>&1 || true
-          if [ "$LOGGED" != "1" ]; then echo "login failed"; exit 1; fi
+          if [ "$LOGGED" != "1" ]; then
+            echo "=== LOGIN FAILED after all attempts; last url printed was ==="
+            cat pub-login.txt 2>/dev/null || true
+            exit 1
+          fi
           unity license activate --personal --accept-eula
           unity license status
           echo "=== INSTALL EDITOR ==="
