@@ -1,0 +1,6 @@
+Unity CLI sends usage analytics and crash reports to help us improve it. To turn this off or learn more: https://docs.unity.com/en-us/unity-cli/data-collection-privacy-controls
+Sign-in URL:
+  https://services.api.unity.com/app-linking/v1/login/redirect/aHR0cHM6Ly9pbXBsaWNpdC9jYWxsYmFjay9sb2dpbi9jaGFubmVsL2RYNWNva0xHR2duU3Y3ZjJIUnMxREduMUY5SEdkMlkySjY5Wg==/https%3A%2F%2Fapi.unity.com%2Fv1%2Foauth2%2Fauthorize?client_id=unity_hub&state=X-qnbepYekrwnWOdUOM8_ZlCbub3Gn9luyhBC1flSgn7srCShUqEX47gWhP-oJRX&code_challenge=3JMpp-FfG82NKLWpfvXzKgDmwT75vOBT0lG01xisiW0&code_challenge_method=S256&response_type=code
+  (If your browser doesn't open, or you're on a remote/headless machine, copy this URL into a browser on a device where you can sign in to your Unity account.)
+Opening browser for sign-in…
+Complete sign-in in the browser. Waiting for confirmation… (Ctrl-C to cancel)
