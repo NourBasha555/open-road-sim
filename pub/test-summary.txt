@@ -1,0 +1,300 @@
+[Licensing::IpcConnector] Channel LicenseClient-runner doesn't exist
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runner" at "2026-12-11T20:40:53.974857Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-runner" (connect: 0.07s, validation: 0.01s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-runner-notifications" at "2026-12-11T20:40:53.980532Z"
+[Licensing::Module] License group:
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+Forcing GfxDevice: OpenGL Core
+kGfxThreadingModeNonThreaded is not supported on OpenGL Core. Reverting to kGfxThreadingModeDirect instead.
+GLX Extensions: GLX_ARB_context_flush_control GLX_ARB_create_context GLX_ARB_create_context_no_error GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_ARB_framebuffer_sRGB GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_create_context_es2_profile GLX_EXT_create_context_es_profile GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_EXT_no_config_context GLX_EXT_texture_from_pixmap GLX_EXT_visual_info GLX_EXT_visual_rating GLX_MESA_copy_sub_buffer GLX_MESA_gl_interop GLX_MESA_query_renderer GLX_SGIS_multisample GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGIX_visual_select_group GLX_SGI_make_current_read 
+Renderer: llvmpipe (LLVM 22.1.2, 256 bits)
+GLES:     0
+ GL_3DFX_texture_compression_FXT1 GL_AMD_conservative_depth GL_AMD_draw_buffers_blend GL_AMD_gpu_shader_int64 GL_AMD_multi_draw_indirect GL_AMD_pinned_memory GL_AMD_query_buffer_object GL_AMD_seamless_cubemap_per_texture GL_AMD_shader_stencil_export GL_AMD_shader_trinary_minmax GL_AMD_texture_texture4 GL_AMD_vertex_shader_layer GL_AMD_vertex_shader_viewport_index GL_ANGLE_texture_compression_dxt3 GL_ANGLE_texture_compression_dxt5 GL_ARB_ES2_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_ES3_compatibility GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_compressed_texture_pixel_storage GL_ARB_compute_shader GL_ARB_conditional_render_inverted GL_ARB_conservative_depth GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_A
+RB_draw_buffers_blend GL_ARB_draw_elements_base_vertex GL_ARB_draw_indirect GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragment_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_shader GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoking_vertex GL
+_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_stencil_export GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_t
+exture_buffer_range GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map_array GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_feedback_overflow_query GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARM_shader_framebuffer_fetch_de
+pth_stencil GL_ATI_blend_equation_separate GL_ATI_meminfo GL_ATI_texture_float GL_ATI_texture_mirror_once GL_EXT_EGL_image_storage GL_EXT_EGL_image_storage_compression GL_EXT_EGL_sync GL_EXT_abgr GL_EXT_blend_equation_separate GL_EXT_debug_label GL_EXT_depth_bounds_test GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_memory_object GL_EXT_memory_object_fd GL_EXT_mesh_shader GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_pixel_buffer_object GL_EXT_polygon_offset_clamp GL_EXT_provoking_vertex GL_EXT_shader_clock GL_EXT_shader_framebuffer_fetch GL_EXT_shader_framebuffer_fetch_non_coherent GL_EXT_shader_image_load_formatted GL_EXT_shader_integer_mix GL_EXT_texture_array GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture_integer GL_EXT_te
+xture_mirror_clamp GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_RG8 GL_EXT_texture_sRGB_decode GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_snorm GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_IBM_multimode_draw_arrays GL_INTEL_shader_atomic_float_minmax GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_KHR_context_flush_control GL_KHR_debug GL_KHR_no_error GL_KHR_parallel_shader_compile GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_KHR_texture_compression_astc_ldr GL_KHR_texture_compression_astc_sliced_3d GL_MESA_framebuffer_flip_y GL_MESA_pack_invert GL_MESA_shader_integer_functions GL_MESA_texture_signed_rgba GL_NVX_gpu_memory_info GL_NV_alpha_to_coverage_dither_control GL_NV_conditional_render GL_NV_copy_image GL_NV_depth_clamp GL_NV_packed_depth_stencil GL_NV_sample_locations GL_NV_shader_atomic_float GL_NV_texture_barrier GL_
+OES_EGL_image GL_OVR_multiview GL_OVR_multiview2 GL_S3_s3tc
+OPENGL LOG: Creating OpenGL 4.6 graphics device ; Context level  <OpenGL 4.5> ; Context handle 1000176000
+[ 40/250    0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_FF4537D0D0598C4E.mvfrm
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&) (at /home/bokken/build/output/unity/unity/Runtime/Export/Scripting/StackTrace.cs:50)
+SELFTEST: start
+SELFTEST: shot a_overview
+SELFTEST: shot x_ov_tint
+SELFTEST: shot b_street
+SELFTEST: WINST chunks=6 far=0 winRend=24 winTris=8408 shopTris=0 otherTris=33388
+SELFTEST: shot x_winonly
+SELFTEST: MATDBG wall0=RoadSim/Surface q=2000 rt=Opaque tex= | wall1=RoadSim/Surface q=2000 rt=Opaque tex= | win=RoadSim/Surface q=2000 rt=Opaque tex= | pal=RoadSim/Surface q=2000 rt=Opaque tex=
+SELFTEST: shot x_dbg_tint
+SELFTEST: shot z_corner
+SELFTEST: shot z_corner_b
+SELFTEST: shot z_corner_c
+SELFTEST: shot z_row
+SELFTEST: shot z_across
+SELFTEST: LIGHT sun=True int=1.40 euler=72/318 shadows=Soft
+SELFTEST: LIGHT bias=0.05/1.00
+SELFTEST: LIGHT q shadows=All dist=36 cascades=2 res=Medium
+SELFTEST: LIGHT ambient Trilight sky=0.52,0.52,0.54
+SELFTEST: SHADER asphalt=RoadSim/Surface|res-ok|std=1 fill=1.00 emis=RGBA(0.000, 0.000, 0.000, 1.000) tex=1 kw=0
+SELFTEST: shot l_shadow_on
+SELFTEST: shot m_shadow_off
+SELFTEST: shot n_sun_off
+SELFTEST: LIGHT cost shadows on=68.9ms off=45.1ms delta=23.8ms sunoff=45.0ms
+SELFTEST: LIGHT deep cost shadows on=80.4ms
+SELFTEST: LIGHT mobile cost shadows off view=150 runs=50.3/41.9/41.3/41.5/41.3 median=41.5ms min=41.3ms max=50.3ms
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: drop y=0.04
+SELFTEST: shot c_chase_frozen
+SELFTEST: CARPARTS count=29 screen=640x480 aspect=1.778
+SELFTEST: CARPARTBOX body_Material.001 mat=carOpaque px=218..422 py=237..434 enabled=True
+SELFTEST: CARPARTBOX glass_Material mat=carGlass px=286..354 py=274..284 enabled=True
+SELFTEST: CARPARTBOX head_Material.009 mat=carEmissive (Instance) px=246..394 py=322..350 enabled=True
+SELFTEST: CARPARTBOX body_Material.008 mat=carOpaque px=290..350 py=277..301 enabled=True
+SELFTEST: CARPARTBOX glass_Material.006 mat=carGlass px=238..402 py=247..310 enabled=True
+SELFTEST: CARPARTBOX body_Material.011 mat=carOpaque px=229..411 py=260..397 enabled=True
+SELFTEST: CARPARTBOX body_Material.032 mat=carOpaque px=316..324 py=337..347 enabled=True
+SELFTEST: CARPARTBOX body_Material.002 mat=carOpaque px=244..396 py=240..402 enabled=True
+SELFTEST: CARPARTBOX body_Material.004 mat=carOpaque px=244..396 py=269..424 enabled=True
+SELFTEST: CARPARTBOX body_Material.003 mat=carOpaque px=228..412 py=256..439 enabled=True
+SELFTEST: CARPARTBOX body_Material.005 mat=carOpaque px=245..395 py=246..370 enabled=True
+SELFTEST: CARPARTBOX body_Material.013 mat=carOpaque px=291..324 py=269..373 enabled=True
+SELFTEST: CARPARTBOX brake_Material.015 mat=carEmissive (Instance) px=291..323 py=270..372 enabled=True
+SELFTEST: CARPARTBOX body_Material.010 mat=carOpaque px=274..294 py=277..328 enabled=True
+SELFTEST: CARPARTBOX body_Material.012 mat=carOpaque px=274..282 py=282..323 enabled=True
+SELFTEST: CARPARTBOX body_Material.010 mat=carOpaque px=345..365 py=277..328 enabled=True
+SELFTEST: CARPARTBOX body_Material.012 mat=carOpaque px=358..365 py=282..323 enabled=True
+SELFTEST: CARPARTBOX body_Material.010 mat=carOpaque px=242..279 py=315..406 enabled=True
+SELFTEST: CARPARTBOX body_Material.012 mat=carOpaque px=243..259 py=322..395 enabled=True
+SELFTEST: CARPARTBOX body_Material.010 mat=carOpaque px=360..397 py=315..406 enabled=True
+SELFTEST: CARPARTBOX body_Material.012 mat=carOpaque px=380..395 py=322..395 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=285..293 py=279..284 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=347..355 py=279..284 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=237..255 py=369..381 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=385..403 py=369..381 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=293..302 py=279..284 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=254..276 py=369..381 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=338..347 py=279..284 enabled=True
+SELFTEST: CARPARTBOX Cube mat=Standard px=364..386 py=369..381 enabled=True
+SELFTEST: DIAG lump pixel(377,405) obj=m mat=asphalt shader=RoadSim/Surface tex= layer=0 meshId=371857150 dist=3.92m point=(-31.60, 0.12, -2.75) n=(0.00, 1.00, 0.00) recvShadows=True castMode=1
+SELFTEST: DIAG lump pixel(377,409) obj=m mat=asphalt shader=RoadSim/Surface tex= layer=0 meshId=371857150 dist=3.85m point=(-31.68, 0.12, -2.74) n=(0.00, 1.00, 0.00) recvShadows=True castMode=1
+SELFTEST: DIAG lump pixel(377,413) obj=m mat=asphalt shader=RoadSim/Surface tex= layer=0 meshId=371857150 dist=3.78m point=(-31.75, 0.12, -2.73) n=(0.00, 1.00, 0.00) recvShadows=True castMode=1
+SELFTEST: shot c_chase
+SELFTEST: shot d_far
+SELFTEST: shot e_hood
+SELFTEST: shot f_cabin
+SELFTEST: indicator left state=-1 blink=1.00 lamps=present
+SELFTEST: shot g_indicator
+SELFTEST: TICK fired=6 in 2.4s indicator=-1 blink=1.00
+SELFTEST: HORN pressed button=True audio=1.0 rect=19,19 audioCallbacks=1983
+SELFTEST: HORN released button=False audio=0.0
+SELFTEST: DRIVE ground=Car@0.16 pos=-30.0,-2.1 near=[m MeshCollider y=0.12..6.92] [GroundCol BoxCollider y=-9.88..0.12] 
+SELFTEST: drive t=0 kmh=15 gear=2 rpm=1351
+SELFTEST: drive t=1 kmh=27 gear=2 rpm=2375
+SELFTEST: drive t=2 kmh=49 gear=2 rpm=5469
+SELFTEST: drive t=3 kmh=69 gear=2 rpm=6162
+SELFTEST: drive t=4 kmh=81 gear=3 rpm=4778
+SELFTEST: drive t=5 kmh=94 gear=3 rpm=5475
+SELFTEST: shot h_driving
+SELFTEST: drive t=6 kmh=106 gear=3 rpm=6024
+SELFTEST: drive t=7 kmh=113 gear=4 rpm=4862
+SELFTEST: drive t=8 kmh=122 gear=4 rpm=5220
+SELFTEST: drive t=9 kmh=129 gear=4 rpm=5502
+SELFTEST: drive t=10 kmh=133 gear=5 rpm=4456
+SELFTEST: drive t=11 kmh=138 gear=5 rpm=4596
+SELFTEST: 0-12s speed=138 in 12.1s
+SELFTEST: AUDIO callbacks=2586 rate=48000 vol=1.00 rpm=4596
+SELFTEST: steer: yaw=209 kmh=90 slip=-5.1
+SELFTEST: shot i_turning
+SELFTEST: braked kmh=0
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Plastic kind=body paint=False src=0.24,0.24,0.24 final=0.24,0.24,0.24 metal=0.00 gloss=0.00 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: RAIN on=False drops=420
+SELFTEST: NIGHT on=False sunInt=1.40 pixelLights=1
+SELFTEST: NIGHT on=True sunInt=0.30 pixelLights=2
+SELFTEST: BUTTON night=True rect=19,64 123x53
+SELFTEST: shot n_avenue
+SELFTEST: RAIN on=True drops=420
+SELFTEST: BUTTON rain=True rect=19,125
+SELFTEST: shot n_rain
+SELFTEST: NIGHTFRAME day=63.1ms night=71.2ms nightrain=71.4ms skyref=41.0ms | night/day=1.13 nightrain/day=1.13 | same camera same run shadows on view=225
+SELFTEST: shot n_drive
+SELFTEST: shot n_drive_high
+SELFTEST: NIGHT on=False sunInt=1.40 pixelLights=1
+SELFTEST: RAIN on=False drops=420
+SELFTEST: BUTTON back night=False rain=False
+SELFTEST: RAIN on=False drops=420
+SELFTEST: NIGHT on=False sunInt=1.40 pixelLights=1
+SELFTEST: CARMODEL sports tris=16362 wheelR=0.3143525
+SELFTEST: CARPART Saba95_Bodymat kind=body paint=True src=0.81,0.61,0.17 final=0.80,0.06,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: drift entry kmh=50
+SELFTEST: drift trace entry=50 vmin=4 vmax=51 slipMoving=37.5 at v=21 spinout=0.93s assist=27.0deg
+SELFTEST: shot j_drift
+SELFTEST: drift OK slip=37.5deg at 21kmh
+SELFTEST: CARMODEL sports tris=16362 wheelR=0.3143525
+SELFTEST: CARPART Saba95_Bodymat kind=body paint=True src=0.81,0.61,0.17 final=0.80,0.06,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: drift-noassist trace entry=50 vmin=4 vmax=51 slipMoving=36.3 at v=21 spinout=0.93s assist=0.0deg
+SELFTEST: shot k_drift_noassist
+SELFTEST: tyres alone do not hold the slide: the assist is masking a handling problem
+SELFTEST: shot o_blockbase
+SELFTEST: shot o_blockrow
+SELFTEST: shot o_blockrow_far
+SELFTEST: shot o_junction
+SELFTEST: shot o_junction_side
+SELFTEST: shot o_sidestreet
+SELFTEST: shot o_sidestreet_mid
+SELFTEST: DIAG renderers=637 sun=int=1.40 shadow=0.92 dir=(-0.21, -0.95, 0.23) ambient=Trilight sky=RGBA(0.520, 0.520, 0.540, 1.000) eq=RGBA(0.580, 0.550, 0.500, 1.000) gnd=RGBA(0.380, 0.350, 0.310, 1.000)
+SELFTEST: MAT asphalt: asphalt tint=RGBA(1.000, 1.000, 1.000, 1.000) smooth=0.10 metal=0.00 bumpScale=1.00 tex= 512x512 avg=(130.1,126.6,122.7) nrm=asphalt_n kw=[_EMISSION,_NORMALMAP] || MAT paving: paving tint=RGBA(0.800, 0.780, 0.750, 1.000) smooth=0.20 metal=0.00 bumpScale=1.00 tex= 256x256 avg=(145.6,142.8,138.2) nrm=paving_n kw=[_NORMALMAP] || MAT facade0: facade0 tint=RGBA(1.020, 1.000, 0.940, 1.000) smooth=0.30 metal=0.05 bumpScale=1.00 tex= 256x256 avg=(151.3,140.0,136.4) nrm=facade_n kw=[_NORMALMAP]
+SELFTEST: AMBIENT probe up=RGBA(0.262, 0.247, 0.235, 1.000) side=RGBA(0.268, 0.241, 0.203, 1.000) down=RGBA(0.200, 0.175, 0.140, 1.000) mode=Trilight intensity=1.00 sky=RGBA(0.520, 0.520, 0.540, 1.000) eq=RGBA(0.580, 0.550, 0.500, 1.000) gnd=RGBA(0.380, 0.350, 0.310, 1.000) refl=1.00 reflMode=Skybox sun=int=1.40 str=0.92
+SELFTEST: DIAG DARK-A pixel(1000,600) obj=m mat=glow shader=RoadSim/RoadFill tex= layer=0 meshId=371857150 dist=3.27m point=(362.95, 0.14, -48.21) n=(0.00, 1.00, 0.00) recvShadows=True castMode=0
+SELFTEST: DIAG DARK-B pixel(900,520) obj=m mat=palette shader=RoadSim/Surface tex= layer=0 meshId=371857150 dist=3.57m point=(363.05, 0.23, -47.83) n=(1.00, 0.00, 0.00) recvShadows=True castMode=1
+SELFTEST: DIAG DARK-C pixel(700,690) obj=m mat=glow shader=RoadSim/RoadFill tex= layer=0 meshId=371857150 dist=2.08m point=(361.32, 0.14, -48.57) n=(0.00, 1.00, 0.00) recvShadows=True castMode=0
+SELFTEST: DIAG LIT-A pixel(500,620) obj=m mat=glow shader=RoadSim/RoadFill tex= layer=0 meshId=371857150 dist=2.08m point=(360.74, 0.14, -48.30) n=(0.00, 1.00, 0.00) recvShadows=True castMode=0
+SELFTEST: DIAG LIT-B pixel(400,680) obj=m mat=glow shader=RoadSim/RoadFill tex= layer=0 meshId=371857150 dist=1.81m point=(360.28, 0.14, -48.53) n=(0.00, 1.00, 0.00) recvShadows=True castMode=0
+SELFTEST: DIAG compare dark(1000,600) vs lit(500,620): sameObj=True sameMesh=True sameMat=True darkMat=glow litMat=glow gap=2.22m
+SELFTEST: DIAG fan y600 | 300:glow/m@2.1 | 350:glow/m@2.1 | 400:glow/m@2.1 | 450:glow/m@2.1 | 500:glow/m@2.2 | 550:glow/m@2.2 | 600:glow/m@2.3 | 650:glow/m@2.4 | 700:glow/m@2.5 | 750:glow/m@2.6 | 800:glow/m@2.7 | 850:glow/m@2.9 | 900:glow/m@3.0 | 950:glow/m@3.1 | 1000:glow/m@3.3 | 1050:palette/m@3.3 | 1100:palette/m@3.2 | 1150:palette/m@3.1 | 1200:palette/m@3.0 | 1250:palette/m@2.9
+SELFTEST: DIAG fan y520 | 300:glow/m@2.5 | 350:glow/m@2.5 | 400:glow/m@2.5 | 450:glow/m@2.6 | 500:glow/m@2.6 | 550:glow/m@2.7 | 600:glow/m@2.9 | 650:glow/m@3.0 | 700:glow/m@3.1 | 750:glow/m@3.3 | 800:glow/m@3.4 | 850:glow/m@3.6 | 900:palette/m@3.6 | 950:palette/m@3.4 | 1000:palette/m@3.3 | 1050:palette/m@3.2 | 1100:palette/m@3.1 | 1150:palette/m@3.0 | 1200:palette/m@2.9 | 1250:palette/m@2.8
+SELFTEST: shot o_sidestreet_tint62
+SELFTEST: shot o_sidestreet_amb16
+SELFTEST: shot o_sidestreet_sun10
+SELFTEST: shot o_sidestreet_combo
+SELFTEST: COMBO tint=62 sun=1.10 ambientUp=RGBA(0.644, 0.606, 0.576, 1.000)
+SELFTEST: shot o_junction_combo
+SELFTEST: LEVERS restored tint=42 sun=1.40 ambientUp=RGBA(0.262, 0.247, 0.235, 1.000) grade=1
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: traffic min gap while parked=8.0m
+SELFTEST: shot k_traffic
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: HANDLING Skyline R34 GT-R 0-100 = 6.6s
+SELFTEST: HANDLING Skyline R34 GT-R brake from 100 km/h = 33.9m, slip max 0.0
+SELFTEST: CARMODEL suv tris=14674 wheelR=0.3395182
+SELFTEST: CARPART BUCKAROO_67_Bodymat kind=body paint=True src=0.21,0.52,0.67 final=0.03,0.09,0.22 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.01
+SELFTEST: HANDLING Luxury SUV 0-100 = 7.3s
+SELFTEST: HANDLING Luxury SUV brake from 100 km/h = 34.0m, slip max 0.0
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: STEER-A hand=0.25 norm=0.25 wheel=8.5deg max=34.0deg disp=111deg
+SELFTEST: STEER-A hand=0.50 norm=0.50 wheel=17.0deg max=34.0deg disp=223deg
+SELFTEST: STEER-A hand=0.75 norm=0.75 wheel=25.5deg max=34.0deg disp=336deg
+SELFTEST: STEER-A hand=1.00 norm=1.00 wheel=34.0deg max=34.0deg disp=448deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-A v=20kmh radius=4.7m geo=4.1m latG=0.63 slipF=0.81 steer=33.3deg max=33.3deg slip=13.3 vmin=19 vmax=26 hold=BAD disp=440deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-A v=50kmh radius=14.3m geo=11.8m latG=1.38 slipF=0.61 steer=12.7deg max=28.3deg slip=0.8 vmin=50 vmax=59 hold=BAD disp=168deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-A v=100kmh radius=35.2m geo=16.7m latG=2.23 slipF=0.84 steer=9.0deg max=20.1deg slip=-3.9 vmin=100 vmax=103 hold=OK disp=120deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-B v=19kmh radius=4.6m geo=4.1m latG=0.64 slipF=0.78 steer=33.3deg max=33.3deg slip=13.7 vmin=19 vmax=28 hold=BAD disp=440deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-B v=50kmh radius=14.1m geo=11.8m latG=1.40 slipF=0.57 steer=12.7deg max=28.3deg slip=1.3 vmin=50 vmax=60 hold=BAD disp=168deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-B v=100kmh radius=33.1m geo=16.7m latG=2.37 slipF=0.78 steer=9.0deg max=20.1deg slip=-3.4 vmin=100 vmax=103 hold=OK disp=120deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: STEER-C hand=0.25 norm=0.25 wheel=9.5deg max=38.0deg disp=110deg
+SELFTEST: STEER-C hand=0.50 norm=0.50 wheel=19.0deg max=38.0deg disp=223deg
+SELFTEST: STEER-C hand=0.75 norm=0.75 wheel=28.5deg max=38.0deg disp=336deg
+SELFTEST: STEER-C hand=1.00 norm=1.00 wheel=38.0deg max=38.0deg disp=448deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-C v=20kmh radius=5.8m geo=3.5m latG=0.54 slipF=1.82 steer=37.1deg max=37.1deg slip=1.4 vmin=20 vmax=22 hold=OK disp=439deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-C v=50kmh radius=10.4m geo=10.5m latG=1.90 slipF=0.84 steer=14.2deg max=31.6deg slip=-1.5 vmin=50 vmax=58 hold=BAD disp=168deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-C v=98kmh radius=36.6m geo=14.8m latG=2.06 slipF=1.84 steer=10.2deg max=22.6deg slip=-8.7 vmin=96 vmax=99 hold=OK disp=120deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-D v=19kmh radius=4.5m geo=4.1m latG=0.66 slipF=0.65 steer=33.3deg max=33.3deg slip=14.4 vmin=19 vmax=26 hold=BAD disp=441deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-D v=50kmh radius=12.2m geo=11.8m latG=1.61 slipF=0.50 steer=12.7deg max=28.3deg slip=1.3 vmin=50 vmax=58 hold=BAD disp=168deg assist=0.0deg
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: TURN-D v=99kmh radius=22.6m geo=16.7m latG=3.45 slipF=0.88 steer=9.1deg max=20.1deg slip=-5.7 vmin=94 vmax=100 hold=BAD disp=120deg assist=0.0deg
+SELFTEST: CHOOSER previews built TrueTrueTrueTrue
+SELFTEST: CHOOSER 0 r34 320x200 saved
+SELFTEST: CHOOSER 1 sports 320x200 saved
+SELFTEST: CHOOSER 2 suv 320x200 saved
+SELFTEST: CHOOSER 3 hatch 320x200 saved
+SELFTEST: shot s_junction
+SELFTEST: shot s_junction_cross
+SELFTEST: FRAME avenue runs=42.8/42.7/43.1 median=42.8ms | junction runs=39.2/39.3/40.0 median=39.3ms | reference sky runs=24.7/25.0/25.1 median=25.0ms | avenue/reference=1.72 junction/reference=1.58 | shadows off view=150 alternating in one run
+SELFTEST: COL census at car=(1046,1324) radius=300m inRadius=334 building=304 padwall=25 ground=0 wheel=4 carbody=1 other=0 []
+SELFTEST: COL frontage rays from car x=1046 +z hits=3/20 -z hits=3/20 0:z=2.5/bcol 1:z=2.5/bcol 2:z=5.4/bcol 
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: shot k_kerb_on
+SELFTEST: shot k_kerb_off
+SELFTEST: KERB vmax=10 speedOnPavement=10 yMin=-0.05 yMax=0.57 endSpeed=45 endPos=21.4,3.9 (road z=0, kerb 4.2..4.3, pavement to 6.6, buildings from 7.2)
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: shot c_CRASH96_hit
+SELFTEST: shot c_CRASH96_after
+SELFTEST: shot c_CRASH96
+SELFTEST: CRASH96 kmh=96 angle=0 faceZ=7.2 endZ=4.0 endX=72.0 penetration=-3.24m withinX=True maxcrash=1.00 vmax=96 engineOn=True gapToWall=2.21m hit=m insideBuilding=0 insideOther=0 insideAny=0 pushedOut=0.0m
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: shot c_CRASH60ANG_hit
+SELFTEST: shot c_CRASH60ANG_after
+SELFTEST: shot c_CRASH60ANG
+SELFTEST: CRASH60ANG kmh=60 angle=30 faceZ=7.2 endZ=4.6 endX=70.3 penetration=-2.56m withinX=True maxcrash=0.94 vmax=61 engineOn=True gapToWall=2.96m hit=m insideBuilding=0 insideOther=0 insideAny=0 pushedOut=0.0m
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: MINCOR hand=0.02 road=0.5deg yawRate=2.6deg/s kmh=58
+SELFTEST: MINCOR hand=0.05 road=1.4deg yawRate=6.4deg/s kmh=53
+SELFTEST: MINCOR hand=0.10 road=2.9deg yawRate=12.2deg/s kmh=47
+SELFTEST: MINCOR hand=0.25 road=7.2deg yawRate=29.5deg/s kmh=46
+SELFTEST: CARMODEL r34 tris=62468 wheelR=0.3236373
+SELFTEST: CARPART Material.001 kind=body paint=True src=0.00,0.06,0.56 final=0.56,0.05,0.05 metal=0.05 gloss=0.55 tex=- shader=Standard texavg=- texload=- z=0.00
+SELFTEST: SWEEP50 t=0.00 fing=0 steer=0.00 norm=0.00 disp=0(0.00) road=0.0(0.00) max=28.2 yawRate=0.00 kmh=50
+SELFTEST: shot sw_000
+SELFTEST: SWEEP50 t=0.12 fing=0 steer=0.00 norm=0.00 disp=0(0.00) road=0.0(0.00) max=27.8 yawRate=0.20 kmh=53
+SELFTEST: shot sw_001
+SELFTEST: SWEEP50 t=0.24 fing=0 steer=0.00 norm=0.00 disp=0(0.00) road=0.0(0.00) max=27.4 yawRate=0.34 kmh=55
+SELFTEST: shot sw_002
+SELFTEST: SWEEP50 t=0.36 fing=0 steer=0.00 norm=0.00 disp=0(0.00) road=0.0(0.00) max=27.0 yawRate=0.38 kmh=58
+SELFTEST: shot sw_003
+SELFTEST: SWEEP50 t=0.47 fing=1 steer=0.00 norm=0.00 disp=0(0.00) road=0.0(0.00) max=26.6 yawRate=0.27 kmh=60
+SELFTEST: shot sw_004
+SELFTEST: SWEEP50 t=0.59 fing=1 steer=0.00 norm=0.00 disp=0(0.00) road=0.0(0.00) max=26.2 yawRate=0.18 kmh=62
+SELFTEST: shot sw_005
+SELFTEST: SWEEP50 t=0.71 fing=1 steer=-0.19 norm=-0.19 disp=-48(-0.11) road=-4.8(-0.19) max=25.9 yawRate=-6.08 kmh=65
+SELFTEST: shot sw_006
+SELFTEST: SWEEP50 t=0.82 fing=1 steer=-0.39 norm=-0.38 disp=-110(-0.24) road=-9.7(-0.38) max=25.6 yawRate=-30.45 kmh=66
+SELFTEST: shot sw_007
+SELFTEST: SWEEP50 t=0.94 fing=1 steer=-0.58 norm=-0.58 disp=-174(-0.39) road=-14.7(-0.58) max=25.5 yawRate=-60.95 kmh=67
+SELFTEST: shot sw_008
+SELFTEST: SWEEP50 t=1.06 fing=1 steer=-0.78 norm=-0.77 disp=-242(-0.54) road=-19.9(-0.77) max=25.8 yawRate=-93.81 kmh=65
+SELFTEST: shot sw_009
+SELFTEST: SWEEP50 t=1.17 fing=1 steer=-0.88 norm=-0.87 disp=-288(-0.64) road=-22.7(-0.87) max=26.1 yawRate=-123.26 kmh=63
+SELFTEST: shot sw_010
+SELFTEST: SWEEP50 t=1.29 fing=1 steer=-0.88 norm=-0.88 disp=-302(-0.67) road=-23.1(-0.88) max=26.4 yawRate=-133.13 kmh=61
+SELFTEST: shot sw_011
+SELFTEST: SWEEP50 t=1.41 fing=1 steer=-0.88 norm=-0.88 disp=-310(-0.69) road=-23.6(-0.88) max=26.9 yawRate=-132.88 kmh=58
+SELFTEST: shot sw_012
+SELFTEST: SWEEP50 t=1.52 fing=1 steer=-0.88 norm=-0.88 disp=-316(-0.70) road=-24.1(-0.88) max=27.5 yawRate=-133.18 kmh=55
+SELFTEST: shot sw_013
+SELFTEST: SWEEP50 t=1.64 fing=1 steer=-0.88 norm=-0.88 disp=-323(-0.72) road=-24.5(-0.88) max=28.0 yawRate=-137.03 kmh=51
+SELFTEST: shot sw_014
+SELFTEST: SWEEP50 t=1.76 fing=1 steer=-0.88 norm=-0.88 disp=-327(-0.73) road=-24.8(-0.88) max=28.4 yawRate=-144.42 kmh=49
+SELFTEST: shot sw_015
+SELFTEST: SWEEP50 t=1.87 fing=1 steer=-0.88 norm=-0.88 disp=-332(-0.74) road=-25.2(-0.88) max=28.7 yawRate=-145.50 kmh=47
+SELFTEST: shot sw_016
+SELFTEST: SWEEP50 t=1.99 fing=1 steer=-0.88 norm=-0.88 disp=-336(-0.75) road=-25.5(-0.88) max=29.1 yawRate=-138.05 kmh=45
+SELFTEST: shot sw_017
+SELFTEST: SWEEP50 t=2.11 fing=1 steer=-0.88 norm=-0.88 disp=-340(-0.76) road=-25.8(-0.88) max=29.5 yawRate=-126.95 kmh=43
+SELFTEST: shot sw_018
+SELFTEST: SWEEP50 t=2.22 fing=1 steer=-0.70 norm=-0.70 disp=-292(-0.65) road=-20.9(-0.70) max=29.7 yawRate=-121.54 kmh=41
+SELFTEST: shot sw_019
