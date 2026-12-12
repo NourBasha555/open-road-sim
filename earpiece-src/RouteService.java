@@ -89,6 +89,8 @@ public final class RouteService extends Service {
     private long lastPlaybackAt;
     private long micFreeUntil;
     private boolean prevRec;
+    private boolean modeOwned;
+    private boolean leavePending;
     private boolean recRelease;
     private boolean configsSeen;
     private int blindEngages;
@@ -220,6 +222,24 @@ public final class RouteService extends Service {
         }
         long now = SystemClock.elapsedRealtime();
 
+        if (externalCall()) {
+            // Another app is in a call (Gemini voice, a WhatsApp call, a phone call).
+            // Drop our silent track and touch nothing: the mode and the route are theirs.
+            if (engaged) {
+                engaged = false;
+                stopKeepAlive();
+                leavePending = modeOwned;
+            }
+            state = 4;
+            updateNotification(false);
+            return;
+        }
+        if (leavePending) {
+            leaveComm();
+            modeOwned = false;
+            leavePending = false;
+        }
+
         boolean playing = otherPlaying();
         if (playing) {
             configsSeen = true;
@@ -282,6 +302,9 @@ public final class RouteService extends Service {
                         && a.getContentType() == AudioAttributes.CONTENT_TYPE_SONIFICATION) {
                     continue; // our own silent keep-alive track
                 }
+                if (a != null && a.getUsage() == AudioAttributes.USAGE_VOICE_COMMUNICATION) {
+                    continue; // a call or a voice session, never ours to route
+                }
                 return true; // the list only holds players that are running right now
             }
         } catch (Throwable t) {
@@ -325,14 +348,59 @@ public final class RouteService extends Service {
             return;
         }
         if (want) {
+            if (externalCall()) {
+                return;
+            }
             enterComm();
+            modeOwned = true;
             startKeepAlive();
             engaged = true;
         } else {
             engaged = false;
             stopKeepAlive();
-            leaveComm();
+            if (modeOwned) {
+                if (externalCall()) {
+                    leavePending = true; // let the other app finish its call first
+                } else {
+                    leaveComm();
+                    modeOwned = false;
+                }
+            }
         }
+    }
+
+    /** True when some other app is in a call and the audio mode is not ours to touch. */
+    private boolean externalCall() {
+        try {
+            int mode = am.getMode();
+            if (mode == AudioManager.MODE_IN_CALL) {
+                return true;
+            }
+            if (mode == AudioManager.MODE_IN_COMMUNICATION && !modeOwned) {
+                return true;
+            }
+            List<AudioRecordingConfiguration> list = am.getActiveRecordingConfigurations();
+            if (list != null) {
+                for (int i = 0; i < list.size(); i++) {
+                    AudioRecordingConfiguration c = list.get(i);
+                    if (c == null) {
+                        continue;
+                    }
+                    int src = c.getClientAudioSource();
+                    if (src == MediaRecorder.AudioSource.VOICE_COMMUNICATION
+                            || src == MediaRecorder.AudioSource.VOICE_CALL) {
+                        if (modeOwned && c.isClientSilenced()) {
+                            // Our own call mode is what is blocking this capture, so it is
+                            // a recorder we should let go of, not somebody else's call.
+                            continue;
+                        }
+                        return true;
+                    }
+                }
+            }
+        } catch (Throwable t) {
+        }
+        return false;
     }
 
     private AudioDeviceInfo earpiece() {
@@ -406,6 +474,9 @@ public final class RouteService extends Service {
         }
         if (s == 3) {
             return "الميكروفون سايب (إيقاف مؤقت)";
+        }
+        if (s == 4) {
+            return "مكالمة شغالة — التطبيق واقف على جنب";
         }
         return "الميكروفون سايب — مستني صوت";
     }
@@ -618,7 +689,7 @@ public final class RouteService extends Service {
         }
         proj = null;
         try {
-            if (am != null) {
+            if (am != null && modeOwned && !externalCall()) {
                 am.setMode(AudioManager.MODE_NORMAL);
                 if (Build.VERSION.SDK_INT >= 31) {
                     am.clearCommunicationDevice();
@@ -626,6 +697,7 @@ public final class RouteService extends Service {
             }
         } catch (Throwable t) {
         }
+        modeOwned = false;
         restoreVolume();
         try {
             stopForeground(true);
