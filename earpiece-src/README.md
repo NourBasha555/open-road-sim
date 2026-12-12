@@ -100,3 +100,14 @@ embedded in `earpiece.html` as base64 and the page's button builds the file in
 the browser and downloads it as `earpiece-1-7.apk`. When you bump the version,
 replace the `B64` string in that page with the new file, update the texts, and
 keep the download file name in step with the version.
+
+## Known exposure (2026-12-12)
+
+The signing key was committed to this public repository in plain base64
+(commit 43ce57c5) and its store password was written into this README in the
+same hour (commit 8bbafda0), before both were replaced by the encrypted copy
+above. Both are still in the git history, so treat this key as exposed. It is
+deliberately not rotated: the app is installed on one phone and is not
+distributed, so forcing a reinstall now is a worse trade than the risk. Before
+this app is ever shared with anyone else, generate a new key, sign the build
+with it, and have every user uninstall and reinstall.
