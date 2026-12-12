@@ -49,7 +49,7 @@ public final class MainActivity extends Activity {
         ver.setTextSize(13f);
         ver.setGravity(17);
         ver.setTextColor(Color.GRAY);
-        ver.setText("الإصدار 1.6");
+        ver.setText("الإصدار 1.7");
 
         status = new TextView(this);
         status.setTextSize(18f);
@@ -136,7 +136,7 @@ public final class MainActivity extends Activity {
         hint2.setGravity(17);
         hint2.setPadding(0, 16, 0, 0);
         hint2.setTextColor(Color.DKGRAY);
-        hint2.setText("في 1.6 التطبيق مبقاش يخلّي الموبايل في وضع مكالمة على طول: بيبقى في وضع مكالمة بس وقت ما في صوت شغال. يعني واتساب يقدر يسجّل عادي وقت ما مفيش صوت شغال. ولو حصل العكس، اضغط «سيب الميكروفون دقيقتين».");
+        hint2.setText("في 1.7 التطبيق بيقف على جنب لو في مكالمة شغالة (زي جيميناي صوت). وفي 1.6 التطبيق مبقاش يخلّي الموبايل في وضع مكالمة على طول: بيبقى في وضع مكالمة بس وقت ما في صوت شغال. يعني واتساب يقدر يسجّل عادي وقت ما مفيش صوت شغال. ولو حصل العكس، اضغط «سيب الميكروفون دقيقتين».");
 
         root.addView(ver);
         root.addView(status);
@@ -218,6 +218,8 @@ public final class MainActivity extends Activity {
             status.setText("الصوت مش شغال في السماعة دلوقتي");
         } else if (s == 1) {
             status.setText("شغّال: الصوت في سماعة المكالمات");
+        } else if (s == 4) {
+            status.setText("مكالمة شغالة — التطبيق واقف على جنب");
         } else if (s == 3) {
             status.setText("شغّال — الميكروفون سايب دلوقتي");
         } else {
