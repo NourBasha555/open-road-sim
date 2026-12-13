@@ -3,7 +3,7 @@
 Android app that sends the sound that would play on the loudspeaker out of the
 top call earpiece, and lets WhatsApp record voice notes while it runs.
 
-Package `com.saif.earpiece`. Current version **1.7** (versionCode 8).
+Package `com.saif.earpiece`. Current version **1.8** (versionCode 9).
 
 The download page is `earpiece.html` in the repo root, published at
 https://nourbasha555.github.io/open-road-sim/earpiece.html
@@ -23,13 +23,14 @@ audio, and an ordinary app gets silence. That is why WhatsApp showed
 mode permanently.
 
 So from 1.6 the app holds the call mode **only while another app is playing
-sound**, and from 1.7 it stands aside completely while another app is in a call:
+sound**, and from 1.7 it stands aside while another app is in a call:
 
 - `AudioManager.getActivePlaybackConfigurations()` plus
   `registerAudioPlaybackCallback` decide whether anything is playing. The app's
   own keep-alive track is tagged `USAGE_MEDIA` + `CONTENT_TYPE_SONIFICATION` so
   it can be told apart from real playback. Playback with usage
-  `USAGE_VOICE_COMMUNICATION` is a call and is never routed by this app.
+  `USAGE_VOICE_COMMUNICATION` or `USAGE_ASSISTANT` is a voice session and is
+  never routed by this app.
 - When nothing is playing for 0.7s the app calls `setMode(MODE_NORMAL)` and the
   microphone is free again.
 - A recording that starts while the call mode is on
@@ -42,6 +43,31 @@ sound**, and from 1.7 it stands aside completely while another app is in a call:
   `MODE_NORMAL` when the call mode was its own and that call is gone.
 - `ACTION_PAUSE` frees the mic by hand for two minutes (button in the app and in
   the notification).
+
+## 1.8: why Gemini had no sound
+
+1.7 released the mic only on the **first** poll after a recording appeared
+(`if (engaged && rec && !prevRec) recRelease = true;`). If the app was already
+routing when the other app started its session, the next poll saw the recording
+already in progress, took `recRelease` as false again, saw the other app's
+playback, and re-engaged the call mode. It then held it for the whole session:
+Gemini's voice was pulled into the earpiece (inaudible unless the phone is at
+your ear) and its microphone was silenced. On top of that, `leaveComm()` only
+cleared the communication device on API 31+, so on this phone (API 29) the
+earpiece stayed the communication device after the app left.
+
+The decision now lives in `Engine.java`, a plain-Java state machine with no
+Android types so it can be tested on a desktop JVM (`EngineTest.java`):
+
+- A call, a voice session (`USAGE_VOICE_COMMUNICATION` / `USAGE_ASSISTANT`
+  playback, or a call-type capture, or a foreign `MODE_IN_COMMUNICATION`) or a
+  recording that overlaps playback is a session that belongs to the other app.
+  The app drops the keep-alive track, gives back the mode and the speakerphone
+  flag, and stays out for 45s after the last sign of it (8s for the
+  recording-plus-playback case) so it cannot grab the route between two turns.
+- Any recording from another app blocks engagement, not just the first poll.
+- `leaveComm()` restores the speakerphone flag it saved before switching it off,
+  so nothing of the app's route survives its exit on API < 31.
 
 Method 2 (capture): MediaProjection playback capture replayed on an `AudioTrack`
 with `USAGE_VOICE_COMMUNICATION` and the earpiece as preferred device, with no
@@ -60,12 +86,19 @@ PLAT=$SDK/platforms/android-34/android.jar
 javac -encoding UTF-8 -source 8 -target 8 -bootclasspath $PLAT -d out/classes $(find src -name '*.java')
 $BT/d8 --lib $PLAT --min-api 26 --output out/dex $(find out/classes -name '*.class')
 $BT/aapt2 link -o out/base.apk -I $PLAT --manifest AndroidManifest.xml \
-    --min-sdk-version 26 --target-sdk-version 33 --version-code 8 --version-name 1.7
+    --min-sdk-version 26 --target-sdk-version 33 --version-code 9 --version-name 1.8
 (cd out/dex && zip -q -X ../base.apk classes.dex)
 $BT/zipalign -f -p 4 out/base.apk out/aligned.apk
 $BT/apksigner sign --ks earpiece.keystore --ks-key-alias earpiece \
     --ks-pass pass:<store password> --key-pass pass:<store password> \
-    --out earpiece-1-7.apk out/aligned.apk
+    --out earpiece-1-8.apk out/aligned.apk
+```
+
+The decision logic can be checked without a phone:
+
+```
+javac -d testout src/com/saif/earpiece/Engine.java test/com/saif/earpiece/EngineTest.java
+java -cp testout com.saif.earpiece.EngineTest
 ```
 
 ## Signing key
@@ -97,7 +130,7 @@ without uninstalling. A new key forces every user to uninstall first.
 
 GitHub's web upload refuses APKs (the commit fails with HTTP 400), so the APK is
 embedded in `earpiece.html` as base64 and the page's button builds the file in
-the browser and downloads it as `earpiece-1-7.apk`. When you bump the version,
+the browser and downloads it as `earpiece-1-8.apk`. When you bump the version,
 replace the `B64` string in that page with the new file, update the texts, and
 keep the download file name in step with the version.
 
