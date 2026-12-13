@@ -29,7 +29,7 @@ import android.os.SystemClock;
 import java.util.List;
 
 /**
- * Version 1.6.
+ * Version 1.8.
  *
  * Method 1 (the one that works on this phone) puts the phone into
  * MODE_IN_COMMUNICATION so that every app's sound comes out of the call
@@ -44,6 +44,15 @@ import java.util.List;
  * the microphone is free for WhatsApp. A recording that starts while the
  * routing is on releases it immediately, and the user can release it by hand
  * for two minutes from the app or the notification.
+ *
+ * 1.8 adds the missing half of that: 1.7 let go only on the first poll after a
+ * recording appeared, so when the app was already routing it re-engaged on the
+ * next poll and held the call mode for the whole of somebody else's voice
+ * session (Gemini): their voice was pulled into the earpiece and their
+ * microphone was silenced. The decision now lives in Engine, which stands aside
+ * for a call, a voice session or a recording that overlaps playback, holds that
+ * for a while after the last sign of it, and gives the audio mode and the
+ * speakerphone flag back when it leaves.
  */
 public final class RouteService extends Service {
 
@@ -73,7 +82,6 @@ public final class RouteService extends Service {
 
     private volatile float gain = 1.8f;
     private volatile boolean captureMode;
-    private volatile boolean engaged;
     private volatile boolean run;
 
     private AudioTrack keepAlive;
@@ -86,15 +94,13 @@ public final class RouteService extends Service {
     private AudioManager.AudioPlaybackCallback playCb;
     private AudioManager.AudioRecordingCallback recCb;
 
-    private long lastPlaybackAt;
     private long micFreeUntil;
-    private boolean prevRec;
-    private boolean modeOwned;
-    private boolean leavePending;
-    private boolean recRelease;
-    private boolean configsSeen;
-    private int blindEngages;
+    private boolean speakerSaved;
+    private boolean savedSpeaker;
     private int lastNotifState = -1;
+
+    /** Holds the routing decision; plain Java so it can be tested off the phone. */
+    private final Engine engine = new Engine();
 
     private final Runnable poller = new Runnable() {
         @Override
@@ -150,7 +156,12 @@ public final class RouteService extends Service {
                 ms = 5000L;
             }
             micFreeUntil = SystemClock.elapsedRealtime() + ms;
-            setEngaged(false);
+            boolean hadMode = engine.modeOwned();
+            engine.release();
+            stopKeepAlive();
+            if (hadMode) {
+                leaveComm();
+            }
             state = 3;
             updateNotification(true);
             handler.removeCallbacks(poller);
@@ -179,6 +190,7 @@ public final class RouteService extends Service {
             return START_STICKY;
         }
 
+        engine.reset();
         startWatchdogs();
         handler.removeCallbacks(poller);
         handler.post(poller);
@@ -220,69 +232,56 @@ public final class RouteService extends Service {
         if (!running || captureMode) {
             return;
         }
-        long now = SystemClock.elapsedRealtime();
+        Engine.In in = new Engine.In();
+        in.now = SystemClock.elapsedRealtime();
+        in.micFreeUntil = micFreeUntil;
+        in.callSession = externalCall();
+        in.voicePlay = otherVoicePlayback();
+        in.playing = otherPlaying();
+        in.recording = otherRecording();
+        in.musicActive = am.isMusicActive();
 
-        if (externalCall()) {
-            // Another app is in a call (Gemini voice, a WhatsApp call, a phone call).
-            // Drop our silent track and touch nothing: the mode and the route are theirs.
-            if (engaged) {
-                engaged = false;
-                stopKeepAlive();
-                leavePending = modeOwned;
-            }
-            state = 4;
-            updateNotification(false);
-            return;
-        }
-        if (leavePending) {
+        Engine.Out out = engine.step(in);
+
+        if (out.leaveMode) {
             leaveComm();
-            modeOwned = false;
-            leavePending = false;
         }
-
-        boolean playing = otherPlaying();
-        if (playing) {
-            configsSeen = true;
+        if (out.disengage) {
+            stopKeepAlive();
         }
-        boolean rec = otherRecording();
-
-        // A recording that starts while we are holding the call mode: let go now and
-        // keep letting go until that recording has finished.
-        if (engaged && rec && !prevRec) {
-            recRelease = true;
+        if (out.engage) {
+            enterComm();
+            startKeepAlive();
         }
-        if (!rec) {
-            recRelease = false;
-        }
-        prevRec = rec;
-
-        if (playing) {
-            lastPlaybackAt = now;
-        }
-
-        boolean want = playing || (now - lastPlaybackAt) < GRACE_MS;
-
-        // If the playback list never names another app but the system says music is
-        // playing, believe the system: engage, and if that keeps happening stop
-        // trusting the list and stay engaged like 1.5 did.
-        if (!want && !engaged && !rec && now >= micFreeUntil && am.isMusicActive()) {
-            want = true;
-            blindEngages++;
-            if (blindEngages >= 2) {
-                lastPlaybackAt = now + 3600000L;
-            }
-        }
-        if (playing) {
-            blindEngages = 0;
-        }
-
-        if (recRelease || now < micFreeUntil) {
-            want = false;
-        }
-
-        setEngaged(want);
-        state = engaged ? 1 : (now < micFreeUntil ? 3 : 2);
+        state = out.state;
         updateNotification(false);
+    }
+
+    /** Another app is playing voice-communication or assistant audio: a voice session, not ours. */
+    private boolean otherVoicePlayback() {
+        try {
+            List<AudioPlaybackConfiguration> list = am.getActivePlaybackConfigurations();
+            if (list == null) {
+                return false;
+            }
+            for (int i = 0; i < list.size(); i++) {
+                AudioPlaybackConfiguration c = list.get(i);
+                if (c == null) {
+                    continue;
+                }
+                AudioAttributes a = c.getAudioAttributes();
+                if (a == null) {
+                    continue;
+                }
+                int usage = a.getUsage();
+                if (usage == AudioAttributes.USAGE_VOICE_COMMUNICATION
+                        || usage == AudioAttributes.USAGE_ASSISTANT) {
+                    return true;
+                }
+            }
+        } catch (Throwable t) {
+        }
+        return false;
     }
 
     private boolean otherPlaying() {
@@ -343,32 +342,6 @@ public final class RouteService extends Service {
         return false;
     }
 
-    private void setEngaged(boolean want) {
-        if (want == engaged) {
-            return;
-        }
-        if (want) {
-            if (externalCall()) {
-                return;
-            }
-            enterComm();
-            modeOwned = true;
-            startKeepAlive();
-            engaged = true;
-        } else {
-            engaged = false;
-            stopKeepAlive();
-            if (modeOwned) {
-                if (externalCall()) {
-                    leavePending = true; // let the other app finish its call first
-                } else {
-                    leaveComm();
-                    modeOwned = false;
-                }
-            }
-        }
-    }
-
     /** True when some other app is in a call and the audio mode is not ours to touch. */
     private boolean externalCall() {
         try {
@@ -376,7 +349,7 @@ public final class RouteService extends Service {
             if (mode == AudioManager.MODE_IN_CALL) {
                 return true;
             }
-            if (mode == AudioManager.MODE_IN_COMMUNICATION && !modeOwned) {
+            if (mode == AudioManager.MODE_IN_COMMUNICATION && !engine.modeOwned()) {
                 return true;
             }
             List<AudioRecordingConfiguration> list = am.getActiveRecordingConfigurations();
@@ -389,7 +362,7 @@ public final class RouteService extends Service {
                     int src = c.getClientAudioSource();
                     if (src == MediaRecorder.AudioSource.VOICE_COMMUNICATION
                             || src == MediaRecorder.AudioSource.VOICE_CALL) {
-                        if (modeOwned && c.isClientSilenced()) {
+                        if (engine.modeOwned() && c.isClientSilenced()) {
                             // Our own call mode is what is blocking this capture, so it is
                             // a recorder we should let go of, not somebody else's call.
                             continue;
@@ -420,6 +393,10 @@ public final class RouteService extends Service {
 
     private void enterComm() {
         try {
+            if (!speakerSaved) {
+                savedSpeaker = am.isSpeakerphoneOn();
+                speakerSaved = true;
+            }
             am.setMode(AudioManager.MODE_IN_COMMUNICATION);
             am.setSpeakerphoneOn(false);
             if (Build.VERSION.SDK_INT >= 31) {
@@ -442,9 +419,16 @@ public final class RouteService extends Service {
             am.setMode(AudioManager.MODE_NORMAL);
             if (Build.VERSION.SDK_INT >= 31) {
                 am.clearCommunicationDevice();
+            } else if (speakerSaved && am.getMode() == AudioManager.MODE_NORMAL) {
+                // Before API 31 there is no clearCommunicationDevice, so put the
+                // speakerphone flag back the way we found it. Otherwise the earpiece
+                // stays the communication device and the next app's voice session is
+                // played into the earpiece instead of where it asked for.
+                am.setSpeakerphoneOn(savedSpeaker);
             }
         } catch (Throwable t) {
         }
+        speakerSaved = false;
     }
 
     private void raiseVolume() {
@@ -476,7 +460,7 @@ public final class RouteService extends Service {
             return "الميكروفون سايب (إيقاف مؤقت)";
         }
         if (s == 4) {
-            return "مكالمة شغالة — التطبيق واقف على جنب";
+            return "مكالمة أو جلسة صوت شغالة — التطبيق واقف على جنب";
         }
         return "الميكروفون سايب — مستني صوت";
     }
@@ -689,7 +673,7 @@ public final class RouteService extends Service {
         }
         proj = null;
         try {
-            if (am != null && modeOwned && !externalCall()) {
+            if (am != null && engine.modeOwned() && !externalCall()) {
                 am.setMode(AudioManager.MODE_NORMAL);
                 if (Build.VERSION.SDK_INT >= 31) {
                     am.clearCommunicationDevice();
@@ -697,7 +681,7 @@ public final class RouteService extends Service {
             }
         } catch (Throwable t) {
         }
-        modeOwned = false;
+        engine.reset();
         restoreVolume();
         try {
             stopForeground(true);
